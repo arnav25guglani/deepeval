@@ -335,6 +335,14 @@ def test_fails_when_no_test_run_was_recorded_and_no_path_is_given(repo):
             ("github.com", "acme", "support-bot"),
         ),
         (
+            "org-12345@github.com:acme/support-bot.git",
+            ("github.com", "acme", "support-bot"),
+        ),
+        (
+            "build-bot@github.example.com:acme/support-bot.git",
+            ("github.example.com", "acme", "support-bot"),
+        ),
+        (
             "https://github.com/acme/support-bot",
             ("github.com", "acme", "support-bot"),
         ),
